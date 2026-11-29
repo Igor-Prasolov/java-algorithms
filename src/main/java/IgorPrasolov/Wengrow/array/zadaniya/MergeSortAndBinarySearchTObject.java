@@ -51,7 +51,6 @@ public class MergeSortAndBinarySearchTObject {
                 .map(Dog::new)
                 .collect(Collectors.toList());
 
-        // найдите Белку
         Dog dog = new Dog("Белка");
         String result = search(unsortedDogs, dog)
                 .map(d -> "А вот и собака по кличке " + d + " нашлась")
